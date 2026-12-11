@@ -3,7 +3,8 @@ import { getFirestore } from 'firebase/firestore';
 import { getAnalytics } from 'firebase/analytics';
 
 const firebaseConfig = {
-  apiKey: "AIzaSyApAppWmdHS2z28HHQaxiqA5alFCWYmNPs",
+  // 키를 저장소에 직접 적지 않습니다. Vercel 환경변수 VITE_FIREBASE_API_KEY 에 등록하세요.
+  apiKey: (import.meta as any).env.VITE_FIREBASE_API_KEY || '',
   authDomain: "saudi-e95a2.firebaseapp.com",
   projectId: "saudi-e95a2",
   storageBucket: "saudi-e95a2.firebasestorage.app",
